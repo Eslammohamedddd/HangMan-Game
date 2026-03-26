@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HangMan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="19-15-8-23-11-26-53m.jpg">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- game info -->
+
+    <div class="game-info">
+        <div class="game-name">HangMan</div>
+
+        <div class="category">
+            Relevent To: <span></span>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- two sides -->
+
+    <div class="row">
+
+        <!-- draw side -->
+
+        <div class="hangman-draw">
+
+            <div class="the-draw">
+
+                <div class="the-stand"></div>
+                <div class="the-hang"></div>
+                <div class="the-rope"></div>
+
+                <div class="the-man">
+                    <div class="head"></div>
+                    <div class="body"></div>
+                    <div class="hands"></div>
+                    <div class="legs"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- letters keyboard -->
+
+        <div class="letters"></div>
+
+    </div>
+
+    <hr>
+
+    <!-- word letters -->
+
+    <div class="letters-game"></div>
+
+</div>
+<audio id="success" src="mixkit-achievement-bell-600.wav" ></audio>
+<audio id="fail" src="mixkit-wrong-answer-fail-notification-946.wav" ></audio>
+<script src="script.js"></script>
+
+</body>
+</html>
